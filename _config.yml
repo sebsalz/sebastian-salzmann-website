@@ -6,7 +6,7 @@ name: "Vorname Nachname"
 description: "Akademische Website – Forschung, CV und Projekte"
 url: "https://sebastian-salzmann.de"
 baseurl: ""                          # leer lassen, wenn eigene Domain per CNAME genutzt wird
-repository: "username/username.github.io"  # TODO: dein GitHub-Repo, Format "user/repo"
+repository: "sebsalz/jfsalzmann-website"
 
 locale: "de-DE"                      # auf "en-US" ändern, falls Seite auf Englisch sein soll
 minimal_mistakes_skin: "default"     # weitere Skins: air, aqua, contrast, dark, dirt, neon, mint, plum, sunrise
@@ -42,7 +42,7 @@ author:
       url: "https://orcid.org/0000-0000-0000-0000"   # TODO
     - label: "GitHub"
       icon: "fab fa-fw fa-github"
-      url: "https://github.com/username"             # TODO
+      url: "https://github.com/sebsalz"             # TODO
     - label: "LinkedIn"
       icon: "fab fa-fw fa-linkedin"
       url: "https://www.linkedin.com/in/username"     # TODO
@@ -54,7 +54,7 @@ footer:
       url: "mailto:name@example.com"
     - label: "GitHub"
       icon: "fab fa-fw fa-github"
-      url: "https://github.com/username"
+      url: "https://github.com/sebsalz"
 
 # ------------------------------------------------
 # Defaults – sorgt dafür, dass alle Seiten in _pages
