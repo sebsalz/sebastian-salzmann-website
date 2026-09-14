@@ -1,4 +1,4 @@
-# jfsalzmann-website
+# sebastian-salzmann-website
 
 Akademische Portfolio-Website, gebaut mit [Jekyll](https://jekyllrb.com/) und dem
 [Minimal Mistakes](https://mmistakes.github.io/minimal-mistakes/) Theme.

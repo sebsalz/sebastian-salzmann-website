@@ -6,7 +6,7 @@ name: "Vorname Nachname"
 description: "Akademische Website – Forschung, CV und Projekte"
 url: "https://sebastian-salzmann.de"
 baseurl: ""                          # leer lassen, wenn eigene Domain per CNAME genutzt wird
-repository: "sebsalz/jfsalzmann-website"
+repository: "sebsalz/sebastian-salzmann-website"
 
 locale: "de-DE"                      # auf "en-US" ändern, falls Seite auf Englisch sein soll
 minimal_mistakes_skin: "default"     # weitere Skins: air, aqua, contrast, dark, dirt, neon, mint, plum, sunrise

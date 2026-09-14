@@ -9,7 +9,7 @@ beschäftigt sich mit [Forschungsschwerpunkt 1], [Forschungsschwerpunkt 2] und
 [Forschungsschwerpunkt 3].
 
 <!-- TODO: Ersetze diesen Text durch eine kurze Vorstellung von dir – ähnlich dem
-     Aufbau von jfsalzmann.com: 2–4 Sätze über dich, deinen aktuellen Status
+     Aufbau einer akademischen Beispielseite: 2–4 Sätze über dich, deinen aktuellen Status
      (z.B. "incoming PhD student"), und deine Forschungsinteressen. -->
 
 ## Forschungsinteressen
