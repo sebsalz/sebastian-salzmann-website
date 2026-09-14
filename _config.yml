@@ -4,7 +4,7 @@
 title: "Vorname Nachname"
 name: "Vorname Nachname"
 description: "Akademische Website – Forschung, CV und Projekte"
-url: "https://username.github.io"   # TODO: ggf. durch eigene Domain ersetzen
+url: "https://sebastian-salzmann.de"
 baseurl: ""                          # leer lassen, wenn eigene Domain per CNAME genutzt wird
 repository: "username/username.github.io"  # TODO: dein GitHub-Repo, Format "user/repo"
 
