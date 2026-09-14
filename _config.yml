@@ -1,0 +1,91 @@
+# ------------------------------------------------
+# Grundkonfiguration
+# ------------------------------------------------
+title: "Vorname Nachname"
+name: "Vorname Nachname"
+description: "Akademische Website – Forschung, CV und Projekte"
+url: "https://username.github.io"   # TODO: ggf. durch eigene Domain ersetzen
+baseurl: ""                          # leer lassen, wenn eigene Domain per CNAME genutzt wird
+repository: "username/username.github.io"  # TODO: dein GitHub-Repo, Format "user/repo"
+
+locale: "de-DE"                      # auf "en-US" ändern, falls Seite auf Englisch sein soll
+minimal_mistakes_skin: "default"     # weitere Skins: air, aqua, contrast, dark, dirt, neon, mint, plum, sunrise
+
+# ------------------------------------------------
+# Theme & Plugins
+# ------------------------------------------------
+theme: minimal-mistakes-jekyll
+
+plugins:
+  - jekyll-feed
+  - jekyll-include-cache
+  - jekyll-paginate
+  - jekyll-sitemap
+
+# ------------------------------------------------
+# Autor / Kontakt (erscheint in der Sidebar)
+# ------------------------------------------------
+author:
+  name: "Vorname Nachname"
+  avatar: "/assets/images/profile.jpg"   # TODO: eigenes Profilbild unter assets/images/ ablegen
+  bio: "Kurzbeschreibung: z.B. Doktorand/in an der Universität XY, Forschungsschwerpunkt ABC."
+  location: "Stadt, Land"
+  links:
+    - label: "Email"
+      icon: "fas fa-fw fa-envelope"
+      url: "mailto:name@example.com"     # TODO
+    - label: "Google Scholar"
+      icon: "ai ai-fw ai-google-scholar"
+      url: "https://scholar.google.com/citations?user=TODO"
+    - label: "ORCID"
+      icon: "ai ai-fw ai-orcid"
+      url: "https://orcid.org/0000-0000-0000-0000"   # TODO
+    - label: "GitHub"
+      icon: "fab fa-fw fa-github"
+      url: "https://github.com/username"             # TODO
+    - label: "LinkedIn"
+      icon: "fab fa-fw fa-linkedin"
+      url: "https://www.linkedin.com/in/username"     # TODO
+
+footer:
+  links:
+    - label: "Email"
+      icon: "fas fa-fw fa-envelope"
+      url: "mailto:name@example.com"
+    - label: "GitHub"
+      icon: "fab fa-fw fa-github"
+      url: "https://github.com/username"
+
+# ------------------------------------------------
+# Defaults – sorgt dafür, dass alle Seiten in _pages
+# automatisch das richtige Layout bekommen
+# ------------------------------------------------
+defaults:
+  - scope:
+      path: ""
+      type: pages
+    values:
+      layout: single
+      author_profile: true
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: single
+      author_profile: true
+      read_time: true
+      share: true
+
+# ------------------------------------------------
+# Build-Einstellungen
+# ------------------------------------------------
+markdown: kramdown
+highlighter: rouge
+include:
+  - _pages
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor

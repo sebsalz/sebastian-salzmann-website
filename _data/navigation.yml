@@ -1,0 +1,12 @@
+# Hauptnavigation im Header
+# Wird in _config.yml automatisch eingebunden (Minimal Mistakes liest main: standardmäßig)
+
+main:
+  - title: "Home"
+    url: /
+  - title: "CV"
+    url: /cv/
+  - title: "Projects"
+    url: /projects/
+  - title: "Contact"
+    url: /contact/
