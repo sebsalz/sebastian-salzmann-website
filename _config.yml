@@ -4,7 +4,7 @@
 title: "Vorname Nachname"
 name: "Vorname Nachname"
 description: "Akademische Website – Forschung, CV und Projekte"
-url: "https://sebastian-salzmann.de"
+url: "https://sebastian-salzmann.com"
 baseurl: ""                          # leer lassen, wenn eigene Domain per CNAME genutzt wird
 repository: "sebsalz/sebastian-salzmann-website"
 
