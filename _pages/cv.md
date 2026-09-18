@@ -12,7 +12,7 @@ classes: wide
 : Central European University (CEU), Vienna, Austria &nbsp;·&nbsp; 09/2025–06/2026
 : GPA: 3.88. Thesis: Applied machine learning, causal inference, and LLM-driven text classification to a dataset of 275,000+ freedom-of-information requests to identify legal, political, and organizational drivers of administrative legal decision-making.
 
-**First State Law Examination (J.D. equivalent)**
+**First State Law Examination**
 : Humboldt-Universität zu Berlin, Germany &nbsp;·&nbsp; 10/2019–03/2025
 : Grade: 11.99/18 (top 5% nationally). Major in Transnational and International Law, completed at the University of Geneva, Switzerland. Semesters abroad at University College Dublin, Ireland, and Eötvös Loránd University (ELTE), Budapest, Hungary.
 
@@ -48,10 +48,17 @@ classes: wide
 
 ## Research Skills
 
-- **Quantitative & Computational Methods:** Machine learning, causal inference, applied NLP/LLM methods (content generation & evaluation)
-- **Software:** R (proficient), Python (working knowledge), Excel/Google Sheets (proficient)
-- **Legal Research:** Litigation & strategic advocacy, comparative law (civil & common law), editorial & citation review
-- **Languages:** German (native), English (fluent), French (conversational)
+**Quantitative & Computational Methods**
+: Machine learning, causal inference, applied NLP/LLM methods (content generation & evaluation)
+
+**Software**
+: R (proficient), Python (working knowledge), Excel/Google Sheets (proficient)
+
+**Legal Research**
+: Litigation & strategic advocacy, comparative law (civil & common law), editorial & citation review
+
+**Languages**
+: German (native), English (fluent), French (conversational)
 
 ---
 

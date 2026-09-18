@@ -13,15 +13,18 @@ administrative and legal decision-making.
 
 ## Research Interests
 
-- Computational legal studies & law and technology
-- Administrative decision-making and bureaucratic behavior
-- Causal inference and machine learning applied to legal and political data
-- NLP / LLM applications in legal and policy research
-- Freedom of information, transparency, and access to justice
-- Strategic litigation and comparative law
+My research interests include computational legal studies and law and technology,
+administrative decision-making and bureaucratic behavior, causal inference and machine learning
+applied to legal and political data, NLP/LLM applications in legal and policy research, freedom
+of information and access to justice, and strategic litigation and comparative law.
 
 ## Recent
 
-- **2026** – Research Assistant on the Net-Rol project at CEU, Vienna
-- **04/2026** – Publication: "Police Access to Mobile Phones: Inadequate Legal Safeguards," Grundrechte-Report 2026
-- **05/2024** – Conference talk on strategic climate litigation, International Climate Law Conference, Prague
+**2026**
+: Research Assistant on the Net-Rol project at CEU, Vienna
+
+**April 2026**
+: Publication: "Police Access to Mobile Phones: Inadequate Legal Safeguards," Grundrechte-Report 2026
+
+**May 2024**
+: Conference talk on strategic climate litigation, International Climate Law Conference, Prague
