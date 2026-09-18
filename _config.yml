@@ -1,14 +1,14 @@
 # ------------------------------------------------
 # Grundkonfiguration
 # ------------------------------------------------
-title: "Vorname Nachname"
-name: "Vorname Nachname"
-description: "Akademische Website – Forschung, CV und Projekte"
+title: "Sebastian Salzmann"
+name: "Sebastian Salzmann"
+description: "Academic website – Law, Public Policy & Computational Social Science"
 url: "https://sebastian-salzmann.com"
 baseurl: ""                          # leer lassen, wenn eigene Domain per CNAME genutzt wird
 repository: "sebsalz/sebastian-salzmann-website"
 
-locale: "de-DE"                      # auf "en-US" ändern, falls Seite auf Englisch sein soll
+locale: "en-US"
 minimal_mistakes_skin: "default"     # weitere Skins: air, aqua, contrast, dark, dirt, neon, mint, plum, sunrise
 
 # ------------------------------------------------
@@ -26,14 +26,14 @@ plugins:
 # Autor / Kontakt (erscheint in der Sidebar)
 # ------------------------------------------------
 author:
-  name: "Vorname Nachname"
+  name: "Sebastian Salzmann"
   avatar: "/assets/images/profile.jpg"   # TODO: eigenes Profilbild unter assets/images/ ablegen
-  bio: "Kurzbeschreibung: z.B. Doktorand/in an der Universität XY, Forschungsschwerpunkt ABC."
-  location: "Stadt, Land"
+  bio: "M.A. candidate in Public Policy (CEU Vienna) & Jurist — law, causal inference, and NLP/LLM methods for policy research."
+  location: "Vienna, Austria"
   links:
     - label: "Email"
       icon: "fas fa-fw fa-envelope"
-      url: "mailto:name@example.com"     # TODO
+      url: "mailto:sebastian@salzmanns.de"
     - label: "Google Scholar"
       icon: "ai ai-fw ai-google-scholar"
       url: "https://scholar.google.com/citations?user=TODO"
@@ -51,7 +51,7 @@ footer:
   links:
     - label: "Email"
       icon: "fas fa-fw fa-envelope"
-      url: "mailto:name@example.com"
+      url: "mailto:sebastian@salzmanns.de"
     - label: "GitHub"
       icon: "fab fa-fw fa-github"
       url: "https://github.com/sebsalz"
