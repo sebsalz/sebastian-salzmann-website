@@ -5,20 +5,17 @@ layout: single
 author_profile: true
 ---
 
-Am besten erreichst du mich per E-Mail unter
-[name@example.com](mailto:name@example.com).
-<!-- TODO: eigene E-Mail-Adresse eintragen -->
+The best way to reach me is by email at
+[sebastian@salzmanns.de](mailto:sebastian@salzmanns.de).
 
-Weitere Möglichkeiten, mit mir in Kontakt zu treten oder meine Arbeit zu
-verfolgen, findest du in der Seitenleiste links (Google Scholar, ORCID,
-GitHub, LinkedIn).
+Other ways to follow my work or get in touch are listed in the sidebar on the left
+(GitHub, and — once added — Google Scholar, ORCID, and LinkedIn).
 
-## Büroadresse
+## Affiliation
 
-[Institution]
-[Straße Hausnummer]
-[PLZ Stadt]
-[Land]
+Central European University (CEU)
+Department of Public Policy
+Vienna, Austria
 
-<!-- Optional: Sprechstunden, Postanschrift, Kontaktformular über ein
-     externes Tool wie Formspree ergänzen. -->
+<!-- Optional: genaue Institutsadresse, Büro/Sprechstunden, oder ein Kontaktformular
+     (z.B. über Formspree) ergänzen. -->
