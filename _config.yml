@@ -55,6 +55,12 @@ footer:
     - label: "GitHub"
       icon: "fab fa-fw fa-github"
       url: "https://github.com/sebsalz"
+    - label: "Impressum"
+      icon: "fas fa-fw fa-scale-balanced"
+      url: "/impressum/"
+    - label: "Datenschutz"
+      icon: "fas fa-fw fa-shield-halved"
+      url: "/datenschutz/"
 
 # ------------------------------------------------
 # Defaults – sorgt dafür, dass alle Seiten in _pages
